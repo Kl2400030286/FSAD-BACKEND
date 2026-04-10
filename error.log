@@ -1,0 +1,226 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.example:backend >-------------------------
+[INFO] Building backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 38 source files with javac [debug release 17] to target\classes
+[INFO] Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[183,27] variable groupMemberRepository is already defined in class com.example.backend.controller.AppController
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[186,20] variable userRepository is already defined in class com.example.backend.controller.AppController
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AuthController.java:[98,81] cannot find symbol
+  symbol:   variable randomCode
+  location: class com.example.backend.controller.AuthController
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AuthController.java:[106,145] cannot find symbol
+  symbol:   variable randomCode
+  location: class com.example.backend.controller.AuthController
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[93,33] constructor SubjectDTO in class com.example.backend.dto.SubjectDTO cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.Long,java.lang.String,java.lang.String,java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[98,25] incompatible types: inference variable T has incompatible bounds
+    equality constraints: com.example.backend.dto.SubjectDTO
+    lower bounds: java.lang.Object
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[125,35] cannot find symbol
+  symbol:   method getName()
+  location: variable subjectDTO of type com.example.backend.dto.SubjectDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[126,35] cannot find symbol
+  symbol:   method getCode()
+  location: variable subjectDTO of type com.example.backend.dto.SubjectDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[127,42] cannot find symbol
+  symbol:   method getDescription()
+  location: variable subjectDTO of type com.example.backend.dto.SubjectDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[131,34] constructor SubjectDTO in class com.example.backend.dto.SubjectDTO cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.Long,java.lang.String,java.lang.String,java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[222,24] cannot find symbol
+  symbol:   method setId(java.lang.Long)
+  location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[223,24] cannot find symbol
+  symbol:   method setSubjectId(java.lang.Long)
+  location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[224,24] cannot find symbol
+  symbol:   method setGroupId(java.lang.Long)
+  location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[225,24] cannot find symbol
+  symbol:   method setTitle(java.lang.String)
+  location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[226,24] cannot find symbol
+  symbol:   method setDescription(java.lang.String)
+  location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[227,24] cannot find symbol
+  symbol:   method setSubmissionUrl(java.lang.String)
+  location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[228,24] cannot find symbol
+  symbol:   method setSubmittedAt(java.time.LocalDateTime)
+  location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[229,24] cannot find symbol
+  symbol:   method setFeedback(java.lang.String)
+  location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[230,24] cannot find symbol
+  symbol:   method setScore(java.lang.Double)
+  location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[262,23] cannot find symbol
+  symbol:   method getTitle()
+  location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[263,29] cannot find symbol
+  symbol:   method getDescription()
+  location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[264,31] cannot find symbol
+  symbol:   method getSubmissionUrl()
+  location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[265,29] cannot find symbol
+  symbol:   method getSubmittedAt()
+  location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[267,39] cannot find symbol
+  symbol:   method getSubjectId()
+  location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[268,44] cannot find symbol
+  symbol:   method getGroupId()
+  location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[272,34] constructor SubmissionDTO in class com.example.backend.dto.SubmissionDTO cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.Long,java.lang.Long,java.lang.Long,java.lang.String,java.lang.String,java.lang.String,java.time.LocalDateTime,java.lang.String,java.lang.Double
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[309,26] cannot find symbol
+  symbol:   method getComments()
+  location: variable dto of type com.example.backend.dto.ReviewDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[310,24] cannot find symbol
+  symbol:   method getRating()
+  location: variable dto of type com.example.backend.dto.ReviewDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[311,28] cannot find symbol
+  symbol:   method getReviewedAt()
+  location: variable dto of type com.example.backend.dto.ReviewDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[313,42] cannot find symbol
+  symbol:   method getSubmissionId()
+  location: variable dto of type com.example.backend.dto.ReviewDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[318,34] constructor ReviewDTO in class com.example.backend.dto.ReviewDTO cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.Long,java.lang.Long,<nulltype>,java.lang.String,java.lang.Integer,java.time.LocalDateTime
+  reason: actual and formal argument lists differ in length
+[INFO] 31 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.903 s
+[INFO] Finished at: 2026-04-08T17:21:43+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[183,27] variable groupMemberRepository is already defined in class com.example.backend.controller.AppController
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[186,20] variable userRepository is already defined in class com.example.backend.controller.AppController
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AuthController.java:[98,81] cannot find symbol
+[ERROR]   symbol:   variable randomCode
+[ERROR]   location: class com.example.backend.controller.AuthController
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AuthController.java:[106,145] cannot find symbol
+[ERROR]   symbol:   variable randomCode
+[ERROR]   location: class com.example.backend.controller.AuthController
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[93,33] constructor SubjectDTO in class com.example.backend.dto.SubjectDTO cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.Long,java.lang.String,java.lang.String,java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[98,25] incompatible types: inference variable T has incompatible bounds
+[ERROR]     equality constraints: com.example.backend.dto.SubjectDTO
+[ERROR]     lower bounds: java.lang.Object
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[125,35] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable subjectDTO of type com.example.backend.dto.SubjectDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[126,35] cannot find symbol
+[ERROR]   symbol:   method getCode()
+[ERROR]   location: variable subjectDTO of type com.example.backend.dto.SubjectDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[127,42] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable subjectDTO of type com.example.backend.dto.SubjectDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[131,34] constructor SubjectDTO in class com.example.backend.dto.SubjectDTO cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.Long,java.lang.String,java.lang.String,java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[222,24] cannot find symbol
+[ERROR]   symbol:   method setId(java.lang.Long)
+[ERROR]   location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[223,24] cannot find symbol
+[ERROR]   symbol:   method setSubjectId(java.lang.Long)
+[ERROR]   location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[224,24] cannot find symbol
+[ERROR]   symbol:   method setGroupId(java.lang.Long)
+[ERROR]   location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[225,24] cannot find symbol
+[ERROR]   symbol:   method setTitle(java.lang.String)
+[ERROR]   location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[226,24] cannot find symbol
+[ERROR]   symbol:   method setDescription(java.lang.String)
+[ERROR]   location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[227,24] cannot find symbol
+[ERROR]   symbol:   method setSubmissionUrl(java.lang.String)
+[ERROR]   location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[228,24] cannot find symbol
+[ERROR]   symbol:   method setSubmittedAt(java.time.LocalDateTime)
+[ERROR]   location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[229,24] cannot find symbol
+[ERROR]   symbol:   method setFeedback(java.lang.String)
+[ERROR]   location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[230,24] cannot find symbol
+[ERROR]   symbol:   method setScore(java.lang.Double)
+[ERROR]   location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[262,23] cannot find symbol
+[ERROR]   symbol:   method getTitle()
+[ERROR]   location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[263,29] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[264,31] cannot find symbol
+[ERROR]   symbol:   method getSubmissionUrl()
+[ERROR]   location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[265,29] cannot find symbol
+[ERROR]   symbol:   method getSubmittedAt()
+[ERROR]   location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[267,39] cannot find symbol
+[ERROR]   symbol:   method getSubjectId()
+[ERROR]   location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[268,44] cannot find symbol
+[ERROR]   symbol:   method getGroupId()
+[ERROR]   location: variable dto of type com.example.backend.dto.SubmissionDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[272,34] constructor SubmissionDTO in class com.example.backend.dto.SubmissionDTO cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.Long,java.lang.Long,java.lang.Long,java.lang.String,java.lang.String,java.lang.String,java.time.LocalDateTime,java.lang.String,java.lang.Double
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[309,26] cannot find symbol
+[ERROR]   symbol:   method getComments()
+[ERROR]   location: variable dto of type com.example.backend.dto.ReviewDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[310,24] cannot find symbol
+[ERROR]   symbol:   method getRating()
+[ERROR]   location: variable dto of type com.example.backend.dto.ReviewDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[311,28] cannot find symbol
+[ERROR]   symbol:   method getReviewedAt()
+[ERROR]   location: variable dto of type com.example.backend.dto.ReviewDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[313,42] cannot find symbol
+[ERROR]   symbol:   method getSubmissionId()
+[ERROR]   location: variable dto of type com.example.backend.dto.ReviewDTO
+[ERROR] /C:/Users/Dell/Downloads/fsad/sec 51/src/main/java/com/example/backend/controller/AppController.java:[318,34] constructor ReviewDTO in class com.example.backend.dto.ReviewDTO cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.Long,java.lang.Long,<nulltype>,java.lang.String,java.lang.Integer,java.time.LocalDateTime
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
